@@ -1,15 +1,18 @@
 # Perimeter Link · HackPerimeter 2026
 
 A student hub for GSU Perimeter College: campus feed, Study Buddies, opportunities,
-Ask Perimeter Q&A, and a points leaderboard.
+Ask Perimeter Q&A, and points with rewards.
+
+**Built with AI-assisted development:** most commits were made with Claude, and are labeled that way in the history.
+
+**Team:** [@SheCodeBugg](https://github.com/SheCodeBugg), [@najmaj7](https://github.com/najmaj7), [@Arashinome](https://github.com/Arashinome)
 
 **Live site:** https://shecodebugg.github.io/Hackperimeter/?v=19
 **Mobile preview (phone frame):** https://shecodebugg.github.io/Hackperimeter/phone/
 
 ## Where things live
 - `StudyHub.tsx`: Study Groups (chat servers + study rooms) inside the Buddies tab
-- `perimeter-link.tsx`: **the app** (edit this one). Built from `perimeter_link_gsu_perimeter_college_student_hub (3).tsx` with the Ting version's Opportunities tab.
-- `perimeter-link-ting.tsx` and the `(1)` and `(3)` files: source versions, kept for reference. Not on the live site.
+- `perimeter-link.tsx`: **the app** (edit this one). It combines the team's earlier versions, which are still in the commit history.
 - `src/`, `index.html`, `vite.config.ts`: build setup (rarely need to touch)
 
 ## Run it on your laptop
